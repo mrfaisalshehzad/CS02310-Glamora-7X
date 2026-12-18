@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FFFFFFFF</color>
+    <color name="white">#FF121212</color>
+    <color name="blush">#FF1E1E1E</color>
+    <color name="raspberry">#FFD45D8C</color>
+    <color name="card_magenta">#FF2A1B24</color>
+    <color name="gold">#FFF0C27B</color>
+    <color name="transparent">#00000000</color>
+    <color name="dark_purple">#FF1A0C17</color>
+    <color name="soft_pink">#FF241620</color>
+    <color name="subtext_grey">#FFB0A0B0</color>
+</resources>

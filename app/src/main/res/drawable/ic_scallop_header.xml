@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="16dp"
+    android:viewportWidth="360"
+    android:viewportHeight="16">
+
+    <!-- Top solid background block -->
+    <path
+        android:fillColor="#4A1942"
+        android:pathData="M0,0 H360 V8 H0 Z" />
+
+    <!-- Scalloped bottom arcs -->
+    <path
+        android:fillColor="#4A1942"
+        android:pathData="
+            M0,8
+            A 10,10 0 0 0 20,8
+            A 10,10 0 0 0 40,8
+            A 10,10 0 0 0 60,8
+            A 10,10 0 0 0 80,8
+            A 10,10 0 0 0 100,8
+            A 10,10 0 0 0 120,8
+            A 10,10 0 0 0 140,8
+            A 10,10 0 0 0 160,8
+            A 10,10 0 0 0 180,8
+            A 10,10 0 0 0 200,8
+            A 10,10 0 0 0 220,8
+            A 10,10 0 0 0 240,8
+            A 10,10 0 0 0 260,8
+            A 10,10 0 0 0 280,8
+            A 10,10 0 0 0 300,8
+            A 10,10 0 0 0 320,8
+            A 10,10 0 0 0 340,8
+            A 10,10 0 0 0 360,8
+            V0 H0 Z" />
+</vector>

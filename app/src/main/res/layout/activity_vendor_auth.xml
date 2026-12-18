@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4A1942"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    tools:context=".ui.VendorAuthActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/marcellus"
+            android:text="Salon Owner Portal"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/jakarta"
+            android:text="Register or login to manage your salon, services &amp; bookings"
+            android:textColor="#F0C27B"
+            android:textSize="14sp"
+            android:gravity="center" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:background="#F0C27B" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/jakarta_bold"
+            android:text="CNIC Number (Required for Registration)"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_vendor_cnic"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:autofillHints="postalAddress"
+            android:background="@drawable/bg_input"
+            android:fontFamily="@font/jakarta"
+            android:hint="e.g. 35202-1234567-1"
+            android:inputType="text"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#B0A0B0"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/jakarta_bold"
+            android:text="Email Address"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_vendor_email"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:autofillHints="emailAddress"
+            android:background="@drawable/bg_input"
+            android:fontFamily="@font/jakarta"
+            android:hint="e.g. owner@salon.com"
+            android:inputType="textEmailAddress"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#B0A0B0"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/jakarta_bold"
+            android:text="Password"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_vendor_password"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:autofillHints="password"
+            android:background="@drawable/bg_input"
+            android:fontFamily="@font/jakarta"
+            android:hint="Enter secure password"
+            android:inputType="textPassword"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#B0A0B0"
+            android:textSize="15sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_vendor_register"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_button_gold"
+            android:fontFamily="@font/jakarta_bold"
+            android:stateListAnimator="@null"
+            android:text="Register as Salon Owner"
+            android:textAllCaps="false"
+            android:textColor="#4A1942"
+            android:textSize="16sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_vendor_login"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_button_raspberry"
+            android:fontFamily="@font/jakarta_bold"
+            android:stateListAnimator="@null"
+            android:text="Login as Salon Owner"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_back_to_login"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/jakarta"
+            android:text="&lt; Back to Customer Login"
+            android:textColor="#F0C27B"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>

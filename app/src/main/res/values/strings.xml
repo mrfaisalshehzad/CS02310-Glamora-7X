@@ -1,0 +1,169 @@
+<resources>
+    <string name="app_name">Glamora</string>
+    <string name="glamora">Glamora</string>
+    <string name="logo_letter">G</string>
+    <string name="tagline">Your salon, one tap away</string>
+    <string name="splash_logo_desc">G,Glamora, your salon one tap away</string>
+
+    <!-- General / Navigation -->
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="bookings">Bookings</string>
+    <string name="profile">Profile</string>
+    <string name="my_profile">My profile</string>
+    <string name="account_and_settings">Account and settings</string>
+    <string name="my_favourites">My favourites</string>
+    <string name="salons_you_love">Salons you love</string>
+    <string name="my_bookings">My bookings</string>
+    <string name="your_salon_passes">Your salon passes</string>
+
+    <!-- Main Screen -->
+    <string name="book_your_next">Book your next</string>
+    <string name="salon_visit">salon visit</string>
+    <string name="your_location_lahore">Your location: Lahore</string>
+    <string name="search_salons_or_services">Search salons or services</string>
+    <string name="salons_near_you">Salons near you</string>
+
+    <!-- Salons & Services -->
+    <string name="rose_studio">Rose Studio</string>
+    <string name="noor_salon">Noor Salon</string>
+    <string name="the_bridal_room">The Bridal Room</string>
+    <string name="hair">Hair</string>
+    <string name="makeup">Makeup</string>
+    <string name="nails">Nails</string>
+    <string name="haircut">Haircut</string>
+    <string name="facial">Facial</string>
+    <string name="manicure">Manicure</string>
+    <string name="hair_and_makeup">Hair and makeup</string>
+    <string name="facial_and_nails">Facial and nails</string>
+    <string name="bridal_makeup">Bridal makeup</string>
+    <string name="services">Services</string>
+    <string name="salon_photo">Salon photo</string>
+    <string name="gulberg_lahore_open">Gulberg, Lahore. Open 11 am to 9 pm</string>
+    <string name="choose_date_and_time">Choose date and time</string>
+    <string name="service_at_salon">%1$s at %2$s</string>
+
+    <!-- Dates & Times -->
+    <string name="pick_a_date_and_time">Pick a date and time</string>
+    <string name="haircut_at_rose_studio">Haircut at Rose Studio</string>
+    <string name="december_tap_for_calendar">December (Tap for Calendar)</string>
+    <string name="sat">Sat</string>
+    <string name="sun">Sun</string>
+    <string name="mon">Mon</string>
+    <string name="tue">Tue</string>
+    <string name="wed">Wed</string>
+    <string name="thu">Thu</string>
+    <string name="val_12">12</string>
+    <string name="val_13">13</string>
+    <string name="val_14">14</string>
+    <string name="val_15">15</string>
+    <string name="val_16">16</string>
+    <string name="val_17">17</string>
+    <string name="available_times_tap_clock">Available times (Tap for Time Clock)</string>
+    <string name="time_1100">11:00 am</string>
+    <string name="time_1200">12:00 pm</string>
+    <string name="time_130">1:30 pm</string>
+    <string name="time_300">3:00 pm</string>
+    <string name="time_430">4:30 pm</string>
+    <string name="time_600">6:00 pm</string>
+    <string name="continue_to_checkout">Continue to checkout</string>
+    <string name="mins_45">45 minutes</string>
+    <string name="mins_60">60 minutes</string>
+    <string name="mins_30">30 minutes</string>
+
+    <!-- Checkout & Booking Confirmed -->
+    <string name="checkout">Checkout</string>
+    <string name="check_your_booking">Check your booking</string>
+    <string name="haircut_sat_12_dec">Haircut, Sat 12 Dec at 3:00 pm</string>
+    <string name="total_rs_1600">Total: Rs 1,600</string>
+    <string name="payment_method">Payment method</string>
+    <string name="cash_at_salon">Cash at salon</string>
+    <string name="card">Card</string>
+    <string name="jazzcash">JazzCash</string>
+    <string name="easypaisa">Easypaisa</string>
+    <string name="price">Price</string>
+    <string name="dots"> ....................................................................................</string>
+    <string name="rs_1500">Rs 1,500</string>
+    <string name="rs_3000">Rs 3,000</string>
+    <string name="rs_1200">Rs 1,200</string>
+    <string name="rs_3100">Rs 3,100</string>
+    <string name="rs_100">Rs 100</string>
+    <string name="rs_1600">Rs 1,600</string>
+    <string name="service_fee">Service fee</string>
+    <string name="confirm_booking">Confirm booking</string>
+    <string name="booking_confirmed">Booking confirmed</string>
+    <string name="sat_12_dec_3pm">Sat 12 Dec, 3:00 pm</string>
+    <string name="arrive_early">Please arrive 10 minutes early.</string>
+    <string name="track_booking">Track booking</string>
+
+    <!-- Login -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="log_in">Log in</string>
+    <string name="new_here_create_account">New here? Create an account</string>
+
+    <!-- Profile & Bookings Tabs -->
+    <string name="fav_symbol_favourites">♡  My favourites</string>
+    <string name="symbol_arrow">›</string>
+    <string name="saved_addresses">Saved addresses</string>
+    <string name="notifications">Notifications</string>
+    <string name="settings">Settings</string>
+    <string name="help_and_support">Help and support</string>
+    <string name="log_out">Log out</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="past">Past</string>
+    <string name="haircut_12_dec">Haircut, 12 Dec</string>
+    <string name="facial_20_dec">Facial, 20 Dec</string>
+    <string name="reschedule_booking">Reschedule booking</string>
+    <string name="beauty_quote">“Elegance is the only beauty that never fades.”</string>
+    <string name="beauty_author">— Audrey Hepburn</string>
+    <string name="floral_decor">🌸 ✿ 🌸</string>
+
+    <!-- Vendor Auth & Dashboard & Admin & Settings -->
+    <string name="salon_owner_portal">Salon Owner Portal</string>
+    <string name="vendor_auth_subtitle">Register or login to manage your salon, services &amp; bookings</string>
+    <string name="cnic_number_required">CNIC Number (Required for Registration)</string>
+    <string name="cnic_hint">e.g. 35202-1234567-1</string>
+    <string name="email_address">Email Address</string>
+    <string name="email_hint">e.g. owner@salon.com</string>
+    <string name="password_hint">Enter secure password</string>
+    <string name="register_as_salon_owner">Register as Salon Owner</string>
+    <string name="login_as_salon_owner">Login as Salon Owner</string>
+    <string name="back_to_customer_login">&lt; Back to Customer Login</string>
+    <string name="manage_salons_inventory">Manage Salons, Services &amp; Inventory</string>
+    <string name="platform_analytics_revenue">Platform Analytics &amp; Revenue</string>
+    <string name="total_salons_format">Total Salons: %1$d</string>
+    <string name="total_bookings_format">Total Bookings: %1$d</string>
+    <string name="total_revenue_format">Total Earnings &amp; Revenue: Rs %1$s</string>
+    <string name="add_edit_salon">Add / Edit Salon</string>
+    <string name="salon_name">Salon Name</string>
+    <string name="salon_name_hint">e.g. Chic Beauty Bar</string>
+    <string name="location_timings_subtitle">Location &amp; Timings Subtitle</string>
+    <string name="salon_subtitle_hint">e.g. Model Town, Lahore. Open 10 am to 9 pm</string>
+    <string name="category_hint_text">Category (Hair, Makeup, Nails, Facial)</string>
+    <string name="category_hint">e.g. Hair</string>
+    <string name="service_1_hint">Service 1 (Name, Price, Duration)</string>
+    <string name="service_1_example">e.g. Hair Coloring, Rs 3,500, 60 minutes</string>
+    <string name="service_2_hint">Service 2 (Name, Price, Duration)</string>
+    <string name="service_2_example">e.g. Blow Dry, Rs 1,200, 30 minutes</string>
+    <string name="save_salon_services">Save Salon &amp; Services</string>
+    <string name="existing_salons">Existing Salons</string>
+    <string name="log_out_btn">Log Out</string>
+    <string name="app_preferences_security">App preferences, dark mode &amp; security</string>
+    <string name="dark_theme_mode">Dark Theme Mode</string>
+    <string name="push_notifications">Push Notifications</string>
+    <string name="change_manage_password">Change / Manage Password</string>
+    <string name="update_secure_password">Update your secure account password</string>
+    <string name="clear_app_cache">Clear App Cache &amp; Data</string>
+    <string name="salon_bookings_management">Salon Bookings Management</string>
+    <string name="todays_bookings">Today\'s Bookings</string>
+    <string name="upcoming_bookings">Upcoming Bookings</string>
+    <string name="add_edit_your_salon">Add or Edit Your Salon</string>
+    <string name="save_my_salon">Save My Salon</string>
+    <string name="my_listed_salons">My Listed Salons</string>
+    <string name="email_format">Email: %1$s</string>
+    <string name="salon_category_format">%1$s (%2$s)</string>
+    <string name="no_salons_owner_msg">No salons added by owners yet. Switch to Salon Owner portal from Profile to add salons!</string>
+    <string name="no_fav_salons_msg">No favorite salons yet. Browse salons and tap the heart icon to save them here!</string>
+</resources>

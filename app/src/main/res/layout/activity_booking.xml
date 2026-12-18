@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".ui.BookingActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:fitsSystemWindows="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="100dp">
+
+            <!-- Top Header (Dark Purple Section) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/dark_purple"
+                android:orientation="vertical"
+                android:paddingStart="24dp"
+                android:paddingTop="36dp"
+                android:paddingEnd="24dp"
+                android:paddingBottom="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/marcellus"
+                    android:text="@string/pick_a_date_and_time"
+                    android:textColor="#FFFFFF"
+                    android:textSize="32sp" />
+
+                <TextView
+                    android:id="@+id/tv_booking_subtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/jakarta"
+                    android:text="@string/haircut_at_rose_studio"
+                    android:textColor="@color/gold"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- Scallop bottom edge of header -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="16dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_scallop_header"
+                android:importantForAccessibility="no" />
+
+            <!-- Main Content Container -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="20dp"
+                android:paddingTop="20dp"
+                android:paddingEnd="20dp">
+
+                <!-- Month Section Header -->
+                <LinearLayout
+                    android:id="@+id/header_month_picker"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    tools:ignore="UseCompoundDrawables">
+
+                    <ImageView
+                        android:layout_width="10dp"
+                        android:layout_height="10dp"
+                        android:src="@drawable/ic_bullet_raspberry"
+                        android:importantForAccessibility="no" />
+
+                    <TextView
+                        android:id="@+id/tv_month_header"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/marcellus"
+                        android:text="@string/december_tap_for_calendar"
+                        android:textColor="@color/dark_purple"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <!-- Horizontal Date Picker Cards -->
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:scrollbars="none">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <!-- Date 1 (Sat 12) -->
+                        <LinearLayout
+                            android:id="@+id/date_sat12"
+                            android:layout_width="58dp"
+                            android:layout_height="90dp"
+                            android:background="@drawable/bg_date_selected"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_sat12_day"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/sat"
+                                android:textColor="#FFFFFF"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/tv_sat12_num"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/val_12"
+                                android:textColor="#FFFFFF"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Date 2 (Sun 13) -->
+                        <LinearLayout
+                            android:id="@+id/date_sun13"
+                            android:layout_width="58dp"
+                            android:layout_height="90dp"
+                            android:layout_marginStart="10dp"
+                            android:background="@drawable/bg_date_unselected"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_sun13_day"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/sun"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/tv_sun13_num"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/val_13"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Date 3 (Mon 14) -->
+                        <LinearLayout
+                            android:id="@+id/date_mon14"
+                            android:layout_width="58dp"
+                            android:layout_height="90dp"
+                            android:layout_marginStart="10dp"
+                            android:background="@drawable/bg_date_unselected"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_mon14_day"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/mon"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/tv_mon14_num"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/val_14"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Date 4 (Tue 15) -->
+                        <LinearLayout
+                            android:id="@+id/date_tue15"
+                            android:layout_width="58dp"
+                            android:layout_height="90dp"
+                            android:layout_marginStart="10dp"
+                            android:background="@drawable/bg_date_unselected"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_tue15_day"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/tue"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/tv_tue15_num"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/val_15"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Date 5 (Wed 16) -->
+                        <LinearLayout
+                            android:id="@+id/date_wed16"
+                            android:layout_width="58dp"
+                            android:layout_height="90dp"
+                            android:layout_marginStart="10dp"
+                            android:background="@drawable/bg_date_unselected"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_wed16_day"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/wed"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/tv_wed16_num"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/val_16"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Date 6 (Thu 17) -->
+                        <LinearLayout
+                            android:id="@+id/date_thu17"
+                            android:layout_width="58dp"
+                            android:layout_height="90dp"
+                            android:layout_marginStart="10dp"
+                            android:background="@drawable/bg_date_unselected"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_thu17_day"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/thu"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/tv_thu17_num"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/marcellus"
+                                android:text="@string/val_17"
+                                android:textColor="@color/dark_purple"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <!-- Available Times Section Header -->
+                <LinearLayout
+                    android:id="@+id/header_time_picker"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    tools:ignore="UseCompoundDrawables">
+
+                    <ImageView
+                        android:layout_width="10dp"
+                        android:layout_height="10dp"
+                        android:src="@drawable/ic_bullet_raspberry"
+                        android:importantForAccessibility="no" />
+
+                    <TextView
+                        android:id="@+id/tv_time_header"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/marcellus"
+                        android:text="@string/available_times_tap_clock"
+                        android:textColor="@color/dark_purple"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <!-- Time Slots Grid (Row 1) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/time_1100"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_time_unselected"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="@font/jakarta"
+                        android:gravity="center"
+                        android:text="@string/time_1100"
+                        android:textColor="@color/dark_purple"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/time_1200"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_time_unselected"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="@font/jakarta"
+                        android:gravity="center"
+                        android:text="@string/time_1200"
+                        android:textColor="@color/dark_purple"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/time_130"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_time_unselected"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="@font/jakarta"
+                        android:gravity="center"
+                        android:text="@string/time_130"
+                        android:textColor="@color/dark_purple"
+                        android:textSize="15sp" />
+                </LinearLayout>
+
+                <!-- Time Slots Grid (Row 2) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/time_300"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_time_selected"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="@font/jakarta"
+                        android:gravity="center"
+                        android:text="@string/time_300"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/time_430"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_time_unselected"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="@font/jakarta"
+                        android:gravity="center"
+                        android:text="@string/time_430"
+                        android:textColor="@color/dark_purple"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/time_600"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_time_unselected"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="@font/jakarta"
+                        android:gravity="center"
+                        android:text="@string/time_600"
+                        android:textColor="@color/dark_purple"
+                        android:textSize="15sp" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Floating Checkout Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_checkout"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/bg_button_raspberry"
+        android:elevation="6dp"
+        android:fontFamily="@font/jakarta_bold"
+        android:stateListAnimator="@null"
+        android:text="@string/continue_to_checkout"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+</RelativeLayout>

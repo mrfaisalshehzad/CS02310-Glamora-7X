@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="ArchArtView">
+        <attr name="archMode" format="enum">
+            <enum name="splash" value="0" />
+            <enum name="booked" value="1" />
+        </attr>
+    </declare-styleable>
+
+    <style name="Theme.Glamora.Splash" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@color/blush</item>
+        <item name="android:statusBarColor">@color/blush</item>
+        <item name="android:navigationBarColor">@color/blush</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

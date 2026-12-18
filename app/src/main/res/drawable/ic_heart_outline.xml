@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+
+    <!-- White circle background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,0 A20,20 0 1,0 20,40 A20,20 0 1,0 20,0 Z" />
+
+    <!-- Outline heart icon -->
+    <path
+        android:strokeColor="#B8285A"
+        android:strokeWidth="1.8"
+        android:fillColor="#00000000"
+        android:pathData="M20,28 L18.55,26.68 C13.4,22.01 10,18.93 10,15.13 C10,12.03 12.43,9.6 15.53,9.6 C17.28,9.6 18.96,10.41 20,11.68 C21.04,10.41 22.72,9.6 24.47,9.6 C27.57,9.6 30,12.03 30,15.13 C30,18.93 26.6,22.01 21.45,26.69 Z" />
+</vector>
