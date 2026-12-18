@@ -24,8 +24,23 @@ Glamoura is an Android application developed to make beauty salon services and p
 4. **Salon Booking:** Users can book salon appointments.
 5. **Appointment Management:** Users can manage their appointments.
 
-
 ## App Screenshots
+
+![App Screenshot 1](WhatsApp%20Image%202026-12-18%20at%207.31.06%20AM%20(1).jpeg)
+
+![App Screenshot 2](WhatsApp%20Image%202026-12-18%20at%207.31.06%20AM%20-%20Copy.jpeg)
+
+![App Screenshot 3](WhatsApp%20Image%202026-12-18%20at%207.31.06%20AM.jpeg)
+
+![App Screenshot 4](WhatsApp%20Image%202026-12-18%20at%207.31.07%20AM%20(1).jpeg)
+
+![App Screenshot 5](WhatsApp%20Image%202026-12-18%20at%207.31.07%20AM%20(2).jpeg)
+
+![App Screenshot 6](WhatsApp%20Image%202026-12-18%20at%207.31.07%20AM%20(3).jpeg)
+
+![App Screenshot 7](WhatsApp%20Image%202026-12-18%20at%207.31.07%20AM.jpeg)
+
+![App Screenshot 8](WhatsApp%20Image%202026-12-18%20at%207.31.08%20AM.jpeg)
 
 
 ## How to Run the Project
